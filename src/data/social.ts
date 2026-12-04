@@ -6,6 +6,7 @@ import {
   Bot,
   Phone,
 } from 'lucide-react';
+import { TikTok } from '@/modules/core/components/icons/tiktok-icon';
 
 export const socialLinks = [
   {
@@ -32,6 +33,11 @@ export const socialLinks = [
     name: 'Instagram',
     icon: Instagram,
     url: 'https://www.instagram.com/sentrysec.it/',
+  },
+  {
+    name: 'TikTok',
+    icon: TikTok,
+    url: 'https://www.tiktok.com/@sentrysec',
   },
   {
     name: 'Discord',

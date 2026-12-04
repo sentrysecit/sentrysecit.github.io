@@ -62,7 +62,7 @@ export default function HomePage() {
               <div className="text-sm text-muted-foreground">Miembros</div>
             </div>
             <div>
-              <div className="text-3xl font-bold text-primary">7</div>
+              <div className="text-3xl font-bold text-primary">10</div>
               <div className="text-sm text-muted-foreground">Charlas</div>
             </div>
           </CardContent>
